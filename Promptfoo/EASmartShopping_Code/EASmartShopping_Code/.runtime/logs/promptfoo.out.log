@@ -1,0 +1,5 @@
+Error removing old log file: promptfoo-debug-2026-11-07_04-13-14-708Z.log Error: EPERM: operation not permitted, unlink 'C:\Users\Gaurav Dixit\.promptfoo\logs\promptfoo-debug-2026-11-07_04-13-14-708Z.log'
+Error removing old log file: promptfoo-debug-2026-11-07_09-30-56-930Z.log Error: EPERM: operation not permitted, unlink 'C:\Users\Gaurav Dixit\.promptfoo\logs\promptfoo-debug-2026-11-07_09-30-56-930Z.log'
+Error removing old log file: promptfoo-debug-2026-11-07_04-13-14-708Z.log Error: EPERM: operation not permitted, unlink 'C:\Users\Gaurav Dixit\.promptfoo\logs\promptfoo-debug-2026-11-07_04-13-14-708Z.log'
+Error removing old log file: promptfoo-debug-2026-11-07_09-30-56-930Z.log Error: EPERM: operation not permitted, unlink 'C:\Users\Gaurav Dixit\.promptfoo\logs\promptfoo-debug-2026-11-07_09-30-56-930Z.log'
+Server running at http://localhost:15500 and monitoring for new evals.

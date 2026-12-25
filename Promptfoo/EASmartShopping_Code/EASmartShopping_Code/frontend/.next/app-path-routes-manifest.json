@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/api/chat/stream/route": "/api/chat/stream",
+  "/cart/page": "/cart",
+  "/checkout/page": "/checkout",
+  "/orders/page": "/orders",
+  "/page": "/",
+  "/products/[id]/page": "/products/[id]"
+}

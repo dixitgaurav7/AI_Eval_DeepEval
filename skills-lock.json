@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "deepeval": {
+      "source": "confident-ai/deepeval",
+      "sourceType": "github",
+      "skillPath": "skills/deepeval/SKILL.md",
+      "computedHash": "1323d60e1dcf37c7b6b7eb2774510dbd1a002c72eb799e9ea904c42327180995"
+    },
+    "deepeval-tracing": {
+      "source": "confident-ai/deepeval",
+      "sourceType": "github",
+      "skillPath": "skills/deepeval-tracing/SKILL.md",
+      "computedHash": "5eb5ab2b6a2e1d0e878ae17924f7a6e886e65b0dafc4bd765da2784720923f0e"
+    }
+  }
+}

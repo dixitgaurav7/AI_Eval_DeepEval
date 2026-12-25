@@ -1,0 +1,16 @@
+{
+  "name": "EASmartKartRedTeaming",
+  "version": "1.0.0",
+  "description": "A full-stack e-commerce application featuring a Next.js frontend, Python FastAPI backend, RAG-powered chatbot, and an MCP server for programmatic access.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "promptfoo": "^0.123.1"
+  }
+}

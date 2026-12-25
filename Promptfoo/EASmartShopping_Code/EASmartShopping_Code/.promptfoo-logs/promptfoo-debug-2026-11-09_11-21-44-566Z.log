@@ -1,0 +1,31 @@
+2026-11-09T11:21:45.064Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Successfully enabled SQLite WAL mode
+2026-11-09T11:21:45.067Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Running database migrations from: C:\Users\Gaurav Dixit\Desktop\Promptfoo\EASmartShopping_Code\EASmartShopping_Code\node_modules\promptfoo\dist\drizzle
+2026-11-09T11:21:45.079Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Database migrations completed
+2026-11-09T11:21:45.083Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cjs","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cjs"}
+2026-11-09T11:21:45.084Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.cjs
+2026-11-09T11:21:45.087Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cts","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cts"}
+2026-11-09T11:21:45.087Z [DEBUG] [logger-ChlKG5Wv.js:1474]: TypeScript module detected, registering tsx loader
+2026-11-09T11:21:45.324Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.cts
+2026-11-09T11:21:45.339Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.js","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.js"}
+2026-11-09T11:21:45.340Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.js
+2026-11-09T11:21:45.345Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mjs","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mjs"}
+2026-11-09T11:21:45.345Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.mjs
+2026-11-09T11:21:45.350Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mts","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mts"}
+2026-11-09T11:21:45.350Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.mts
+2026-11-09T11:21:45.354Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.ts","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.ts"}
+2026-11-09T11:21:45.355Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.ts
+2026-11-09T11:21:45.450Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Rewriting config.targets to config.providers
+2026-11-09T11:21:45.493Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Running database migrations from: C:\Users\Gaurav Dixit\Desktop\Promptfoo\EASmartShopping_Code\EASmartShopping_Code\node_modules\promptfoo\dist\drizzle
+2026-11-09T11:21:45.506Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Database migrations completed
+2026-11-09T11:21:45.508Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Setting up file watcher on C:\Users\Gaurav Dixit\Desktop\Promptfoo\getting-started\evalLastWritten
+2026-11-09T11:21:45.508Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Creating signal file at C:\Users\Gaurav Dixit\Desktop\Promptfoo\getting-started\evalLastWritten
+2026-11-09T11:21:45.524Z [INFO]: Server running at http://localhost:15500 and monitoring for new evals.
+2026-11-09T12:34:53.798Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Failed to fetch latest version: TypeError: fetch failed
+2026-11-09T12:34:55.297Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Distinct count query for eval eval-NGo-2026-11-07T09:32:24: 18 in 2ms
+2026-11-09T12:34:55.297Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Using optimized query for table page
+2026-11-09T12:34:55.300Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized count query took 1ms
+2026-11-09T12:34:55.302Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized index query took 1ms
+2026-11-09T12:34:55.302Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Vars query took 0ms
+2026-11-09T12:34:55.325Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Body query took 22ms
+2026-11-09T12:35:03.840Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share config: isCloudEnabled=true, sharing=undefined, evalId=eval-NGo-2026-11-07T09:32:24
+2026-11-09T12:35:03.841Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share domain determined: domain=https://www.promptfoo.app

@@ -1,0 +1,18 @@
+id: 707afc08-ebee-428d-97cb-9153f220c57b
+cloud:
+  appUrl: https://www.promptfoo.app
+  apiHost: https://www.promptfoo.app
+  apiKey: sk-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiZjJjNjE3Mi1kZjkzLTQ1ZDktYjBkYi1lZTVhMDUxMGFmMTQiLCJvcmdhbml6YXRpb25JZCI6IjMxNmU3YWY2LTYxMzItNDk5Ny04OTc1LWRhNDUwZGRhNmIyYiIsInR5cGUiOiJ1c2VyX2FwaV90b2tlbiIsImp0aSI6Ijk3YmRiNjgyLTA3MWUtNDFiOS1hZDUyLTU0YWZkODUxN2I0YyIsImlhdCI6MTc5Mzk4MzU2NCwiZXhwIjoxODI1NTQxMTY0fQ.8h5-AZTArO-io6bWFkic5uTgzbB1IuBsOlQOgsN7y1s
+  authHeaderName: Authorization
+  sharing: false
+  currentOrganizationId: 316e7af6-6132-4997-8975-da450dda6b2b
+  teams:
+    316e7af6-6132-4997-8975-da450dda6b2b:
+      cache:
+        - id: ef652bec-2877-47c6-b29b-5a1fa73e5e66
+          name: AI360
+          slug: ai360
+          lastFetched: '2026-11-05T14:57:56.106Z'
+      currentTeamId: ef652bec-2877-47c6-b29b-5a1fa73e5e66
+account:
+  email: gaurav@learnai360.in

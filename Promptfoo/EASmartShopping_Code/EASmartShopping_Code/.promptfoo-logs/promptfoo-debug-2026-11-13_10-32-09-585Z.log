@@ -1,0 +1,336 @@
+2026-11-13T10:32:10.414Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Successfully enabled SQLite WAL mode
+2026-11-13T10:32:10.427Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Running database migrations from: C:\Users\Gaurav Dixit\Desktop\DeepEval_LLM\Promptfoo\EASmartShopping_Code\EASmartShopping_Code\node_modules\promptfoo\dist\drizzle
+2026-11-13T10:32:10.473Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Database migrations completed
+2026-11-13T10:32:10.485Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cjs","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cjs"}
+2026-11-13T10:32:10.486Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/DeepEval_LLM/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.cjs
+2026-11-13T10:32:10.500Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cts","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.cts"}
+2026-11-13T10:32:10.501Z [DEBUG] [logger-ChlKG5Wv.js:1474]: TypeScript module detected, registering tsx loader
+2026-11-13T10:32:11.117Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/DeepEval_LLM/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.cts
+2026-11-13T10:32:11.174Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.js","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.js"}
+2026-11-13T10:32:11.175Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/DeepEval_LLM/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.js
+2026-11-13T10:32:11.229Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mjs","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mjs"}
+2026-11-13T10:32:11.229Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/DeepEval_LLM/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.mjs
+2026-11-13T10:32:11.251Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mts","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.mts"}
+2026-11-13T10:32:11.252Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/DeepEval_LLM/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.mts
+2026-11-13T10:32:11.265Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting to import module: {"resolvedPath":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.ts","moduleId":"C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\promptfooconfig.ts"}
+2026-11-13T10:32:11.265Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Attempting ESM import from: file:///C:/Users/Gaurav%20Dixit/Desktop/DeepEval_LLM/Promptfoo/EASmartShopping_Code/EASmartShopping_Code/promptfooconfig.ts
+2026-11-13T10:32:11.574Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Rewriting config.targets to config.providers
+2026-11-13T10:32:11.636Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Running database migrations from: C:\Users\Gaurav Dixit\Desktop\DeepEval_LLM\Promptfoo\EASmartShopping_Code\EASmartShopping_Code\node_modules\promptfoo\dist\drizzle
+2026-11-13T10:32:11.667Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Database migrations completed
+2026-11-13T10:32:11.669Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Setting up file watcher on C:\Users\Gaurav Dixit\.promptfoo\evalLastWritten
+2026-11-13T10:32:11.681Z [INFO]: Server running at http://localhost:15500 and monitoring for new evals.
+2026-11-13T10:36:22.869Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T10:36:23.053Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Failed to fetch latest version: TypeError: fetch failed
+2026-11-13T10:36:23.087Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T10:36:23.088Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T10:36:23.088Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T10:36:24.103Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:36:24.742Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:36:24.752Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Distinct count query for eval eval-JnO-2026-11-12T14:22:31: 6 in 4ms
+2026-11-13T10:36:24.755Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Using optimized query for table page
+2026-11-13T10:36:24.759Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized count query took 1ms
+2026-11-13T10:36:24.762Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized index query took 1ms
+2026-11-13T10:36:24.763Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Vars query took 0ms
+2026-11-13T10:36:24.790Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Body query took 27ms
+2026-11-13T10:36:31.909Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:36:31.916Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share config: isCloudEnabled=true, sharing=undefined, evalId=eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:36:31.916Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share domain determined: domain=https://www.promptfoo.app
+2026-11-13T10:36:32.499Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T10:36:32.581Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T10:36:32.582Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T10:36:32.582Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T10:42:13.361Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T10:42:13.489Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T10:42:13.491Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T10:42:13.494Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T10:42:16.542Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T10:42:16.569Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T10:42:16.569Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T10:42:16.570Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T10:46:20.093Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:46:20.348Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:46:20.358Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Distinct count query for eval eval-JnO-2026-11-12T14:22:31: 6 in 1ms
+2026-11-13T10:46:20.359Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Using optimized query for table page
+2026-11-13T10:46:20.361Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized count query took 1ms
+2026-11-13T10:46:20.363Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized index query took 1ms
+2026-11-13T10:46:20.363Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Vars query took 0ms
+2026-11-13T10:46:20.381Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Body query took 17ms
+2026-11-13T12:24:19.479Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T12:24:19.791Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T12:24:19.808Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Distinct count query for eval eval-JnO-2026-11-12T14:22:31: 6 in 3ms
+2026-11-13T12:24:19.808Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Using optimized query for table page
+2026-11-13T12:24:19.810Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized count query took 1ms
+2026-11-13T12:24:19.813Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized index query took 2ms
+2026-11-13T12:24:19.814Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Vars query took 0ms
+2026-11-13T12:24:19.831Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Body query took 17ms
+2026-11-13T12:24:21.066Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T12:24:21.071Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share config: isCloudEnabled=true, sharing=undefined, evalId=eval-JnO-2026-11-12T14:22:31
+2026-11-13T12:24:21.072Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share domain determined: domain=https://www.promptfoo.app
+2026-11-13T12:29:31.519Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T12:29:31.737Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T12:29:31.745Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T12:29:31.747Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:11.512Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Failed to fetch latest version: TypeError: fetch failed
+2026-11-13T14:27:13.335Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T14:27:13.960Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:14.136Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:14.147Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:14.148Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:17.544Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T14:27:17.549Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Distinct count query for eval eval-JnO-2026-11-12T14:22:31: 6 in 2ms
+2026-11-13T14:27:17.549Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Using optimized query for table page
+2026-11-13T14:27:17.551Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized count query took 2ms
+2026-11-13T14:27:17.552Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Optimized index query took 1ms
+2026-11-13T14:27:17.553Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Vars query took 0ms
+2026-11-13T14:27:17.566Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Body query took 13ms
+2026-11-13T14:27:19.046Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:19.062Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T14:27:19.063Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share config: isCloudEnabled=true, sharing=undefined, evalId=eval-JnO-2026-11-12T14:22:31
+2026-11-13T14:27:19.064Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Share domain determined: domain=https://www.promptfoo.app
+2026-11-13T14:27:19.103Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:19.104Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:19.104Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:22.142Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:22.189Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:22.193Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:22.194Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:25.263Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:25.304Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:25.306Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:25.307Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:28.914Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:29.008Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:29.011Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:29.015Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:32.082Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:32.119Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:32.119Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:32.119Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:35.155Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:35.177Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:35.178Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:35.178Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:38.204Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:38.228Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:38.228Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:38.229Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:41.274Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:41.301Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:41.301Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:41.301Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:44.339Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:44.363Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:44.364Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:44.364Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:47.386Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:47.414Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:47.414Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:47.415Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:50.438Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:50.463Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:50.464Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:50.464Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:53.492Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:53.552Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:53.552Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:53.553Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:56.598Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:56.622Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:56.622Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:56.623Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:27:59.662Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:27:59.694Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:27:59.695Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:27:59.695Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:02.730Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:02.767Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:02.768Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:02.768Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:05.802Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:05.819Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:05.820Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:05.821Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:08.850Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:08.878Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:08.878Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:08.879Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:11.944Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:11.966Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:11.966Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:11.967Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:15.003Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:15.043Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:15.043Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:15.044Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:18.077Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:18.129Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:18.130Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:18.131Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:21.676Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:21.729Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:21.730Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:21.730Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:24.778Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:24.805Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:24.806Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:24.807Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}
+2026-11-13T14:28:27.845Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] Checking API health: {"url":"https://www.promptfoo.app/health","env":{}}
+2026-11-13T14:28:27.870Z [DEBUG] [logger-ChlKG5Wv.js:1480]: Api Request
+{
+  "message": "API request",
+  "url": "https://www.promptfoo.app/health",
+  "method": "GET"
+}
+2026-11-13T14:28:27.870Z [DEBUG] [logger-ChlKG5Wv.js:1474]: Connection error, please check your network connectivity to the host: https://www.promptfoo.app/health 
+2026-11-13T14:28:27.871Z [DEBUG] [logger-ChlKG5Wv.js:1474]: [CheckRemoteHealth] API health check failed: {"error":"fetch failed","url":"https://www.promptfoo.app/health"}

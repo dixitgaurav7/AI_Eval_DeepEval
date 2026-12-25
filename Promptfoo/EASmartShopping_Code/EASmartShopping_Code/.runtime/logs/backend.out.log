@@ -1,0 +1,45 @@
+2026-11-12 17:48:29,573 - main - INFO - Starting up e-commerce API...
+2026-11-12 17:48:29,601 - database - INFO - Database initialized successfully
+2026-11-12 17:48:29,619 - main - WARNING - Could not build vector store: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Gaurav Dixit\\Desktop\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\backend\\chroma_db\\996fe328-2cc9-4e1c-afa5-c23f813c1b21\\data_level0.bin'
+2026-11-12 17:48:36,050 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-12 17:48:38,632 - main - INFO - LLM warmed up succeINFO:     127.0.0.1:51875 - "GET /api/health HTTP/1.1" 200 OK
+2026-11-12 17:51:27,412 - main - INFO - GET /api/products category=None search=None
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49696 - "GET /api/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+2026-11-12 17:51:27,554 - main - INFO - GET /api/products category=None search=None
+INFO:     127.0.0.1:49695 - "GET /api/products HTTP/1.1" 200 OK
+2026-11-12 17:51:27,603 - main - INFO - GET /api/products category=None search=None
+INFO:     127.0.0.1:49695 - "GET /api/products HTTP/1.1" 200 OK
+2026-11-12 17:51:27,649 - main - INFO - GET /api/products category=None search=None
+INFO:     127.0.0.1:49695 - "GET /api/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55316 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49958 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58864 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49301 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60490 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64638 - "GET /api/cart/sess_vm846lp7svp HTTP/1.1" 200 OK

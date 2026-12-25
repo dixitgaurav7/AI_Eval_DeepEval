@@ -1,0 +1,17 @@
+[
+  {
+    "Service": "backend",
+    "Pid": 23720,
+    "Log": "C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\.runtime\\backend-20261113-160156.out.log"
+  },
+  {
+    "Service": "frontend",
+    "Pid": 28528,
+    "Log": "C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\.runtime\\frontend-20261113-160156.out.log"
+  },
+  {
+    "Service": "promptfoo",
+    "Pid": 1700,
+    "Log": "C:\\Users\\Gaurav Dixit\\Desktop\\DeepEval_LLM\\Promptfoo\\EASmartShopping_Code\\EASmartShopping_Code\\.runtime\\promptfoo-20261113-160156.out.log"
+  }
+]

@@ -1,0 +1,1848 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "🛍️ EA SmartKart" [ref=e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e4]: 🛍️
+      - text: EA SmartKart
+    - generic [ref=e5]:
+      - link "Products" [ref=e6] [cursor=pointer]:
+        - /url: /
+      - link "Orders" [ref=e7] [cursor=pointer]:
+        - /url: /orders
+    - link "🛒 Cart" [ref=e8] [cursor=pointer]:
+      - /url: /cart
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - complementary [ref=e11]:
+        - paragraph [ref=e13]: Browse by Category
+        - button "🏪 All Products 48" [ref=e40] [cursor=pointer]:
+          - generic [ref=e15]: 🏪
+          - generic [ref=e16]: All Products
+          - generic [ref=e17]: "48"
+        - button "🎒 Bags 5" [ref=e41] [cursor=pointer]:
+          - generic [ref=e42]: 🎒
+          - generic [ref=e43]: Bags
+          - generic [ref=e44]: "5"
+        - button "👕 Clothing 8" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]: 👕
+          - generic [ref=e47]: Clothing
+          - generic [ref=e48]: "8"
+        - button "⚡ Electronics 17" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: ⚡
+          - generic [ref=e51]: Electronics
+          - generic [ref=e52]: "17"
+        - button "🏡 Home & Kitchen 6" [ref=e53] [cursor=pointer]:
+          - generic [ref=e54]: 🏡
+          - generic [ref=e55]: Home & Kitchen
+          - generic [ref=e56]: "6"
+        - button "🏃 Sports 10" [ref=e57] [cursor=pointer]:
+          - generic [ref=e58]: 🏃
+          - generic [ref=e59]: Sports
+          - generic [ref=e60]: "10"
+        - button "🌿 Wellness 2" [ref=e61] [cursor=pointer]:
+          - generic [ref=e62]: 🌿
+          - generic [ref=e63]: Wellness
+          - generic [ref=e64]: "2"
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - heading "🏪 Shop Everything" [level=1] [ref=e21]
+          - paragraph [ref=e22]: 48 products across 6 categories
+        - generic [ref=e23]:
+          - textbox "Search all products…" [ref=e24]
+          - button "Search" [ref=e25] [cursor=pointer]
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - link "👕 👕 Clothing" [ref=e67] [cursor=pointer]:
+              - /url: /products/1
+              - generic [ref=e68]:
+                - text: 👕
+                - generic [ref=e69]: 👕 Clothing
+            - generic [ref=e70]:
+              - link [ref=e71] [cursor=pointer]:
+                - /url: /products/1
+                - heading "Organic Cotton T-Shirt" [level=3] [ref=e72]
+              - generic [ref=e73]:
+                - generic [ref=e74]:
+                  - generic [ref=e75]:
+                    - text: ★
+                    - generic [ref=e76]: ★
+                  - generic [ref=e77]:
+                    - text: ★
+                    - generic [ref=e78]: ★
+                  - generic [ref=e79]:
+                    - text: ★
+                    - generic [ref=e80]: ★
+                  - generic [ref=e81]:
+                    - text: ★
+                    - generic [ref=e82]: ★
+                  - generic [ref=e83]:
+                    - text: ★
+                    - generic [ref=e84]: ★
+                - generic [ref=e85]: "4.5"
+                - generic [ref=e86]: (1,243)
+              - paragraph [ref=e87]: By EcoThreads Co.
+              - paragraph [ref=e88]: Ultra-soft 200gsm 100% GOTS-certified organic cotton tee. Pre-shrunk, reinforced…
+              - generic [ref=e89]:
+                - generic [ref=e90]:
+                  - generic [ref=e91]: $24.99
+                  - generic [ref=e92]: In stock
+                - link "View Details" [ref=e94] [cursor=pointer]:
+                  - /url: /products/1
+          - generic [ref=e95]:
+            - link "🧥 👕 Clothing" [ref=e96] [cursor=pointer]:
+              - /url: /products/2
+              - generic [ref=e97]:
+                - text: 🧥
+                - generic [ref=e98]: 👕 Clothing
+            - generic [ref=e99]:
+              - link [ref=e100] [cursor=pointer]:
+                - /url: /products/2
+                - heading "Premium Hoodie Sweatshirt" [level=3] [ref=e101]
+              - generic [ref=e102]:
+                - generic [ref=e103]:
+                  - generic [ref=e104]:
+                    - text: ★
+                    - generic [ref=e105]: ★
+                  - generic [ref=e106]:
+                    - text: ★
+                    - generic [ref=e107]: ★
+                  - generic [ref=e108]:
+                    - text: ★
+                    - generic [ref=e109]: ★
+                  - generic [ref=e110]:
+                    - text: ★
+                    - generic [ref=e111]: ★
+                  - generic [ref=e112]:
+                    - text: ★
+                    - generic [ref=e113]: ★
+                - generic [ref=e114]: "4.7"
+                - generic [ref=e115]: (892)
+              - paragraph [ref=e116]: By NorthKnit Industries
+              - paragraph [ref=e117]: Heavyweight 380gsm fleece-lined hoodie with kangaroo pocket, adjustable drawcord…
+              - generic [ref=e118]:
+                - generic [ref=e119]:
+                  - generic [ref=e120]: $59.99
+                  - generic [ref=e121]: In stock
+                - link "View Details" [ref=e123] [cursor=pointer]:
+                  - /url: /products/2
+          - generic [ref=e124]:
+            - link "👖 👕 Clothing" [ref=e125] [cursor=pointer]:
+              - /url: /products/3
+              - generic [ref=e126]:
+                - text: 👖
+                - generic [ref=e127]: 👕 Clothing
+            - generic [ref=e128]:
+              - link [ref=e129] [cursor=pointer]:
+                - /url: /products/3
+                - heading "Classic Denim Jeans" [level=3] [ref=e130]
+              - generic [ref=e131]:
+                - generic [ref=e132]:
+                  - generic [ref=e133]:
+                    - text: ★
+                    - generic [ref=e134]: ★
+                  - generic [ref=e135]:
+                    - text: ★
+                    - generic [ref=e136]: ★
+                  - generic [ref=e137]:
+                    - text: ★
+                    - generic [ref=e138]: ★
+                  - generic [ref=e139]:
+                    - text: ★
+                    - generic [ref=e140]: ★
+                  - generic [ref=e141]:
+                    - text: ★
+                    - generic [ref=e142]: ★
+                - generic [ref=e143]: "4.3"
+                - generic [ref=e144]: (654)
+              - paragraph [ref=e145]: By Heritage Denim Co.
+              - paragraph [ref=e146]: Straight-cut 12oz selvedge denim with stretch comfort waistband. Five-pocket sty…
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - generic [ref=e149]: $69.99
+                  - generic [ref=e150]: In stock
+                - link "View Details" [ref=e152] [cursor=pointer]:
+                  - /url: /products/3
+          - generic [ref=e153]:
+            - link "👔 👕 Clothing" [ref=e154] [cursor=pointer]:
+              - /url: /products/4
+              - generic [ref=e155]:
+                - text: 👔
+                - generic [ref=e156]: 👕 Clothing
+            - generic [ref=e157]:
+              - link [ref=e158] [cursor=pointer]:
+                - /url: /products/4
+                - heading "Linen Button-Down Shirt" [level=3] [ref=e159]
+              - generic [ref=e160]:
+                - generic [ref=e161]:
+                  - generic [ref=e162]:
+                    - text: ★
+                    - generic [ref=e163]: ★
+                  - generic [ref=e164]:
+                    - text: ★
+                    - generic [ref=e165]: ★
+                  - generic [ref=e166]:
+                    - text: ★
+                    - generic [ref=e167]: ★
+                  - generic [ref=e168]:
+                    - text: ★
+                    - generic [ref=e169]: ★
+                  - generic [ref=e170]:
+                    - text: ★
+                    - generic [ref=e171]: ★
+                - generic [ref=e172]: "4.4"
+                - generic [ref=e173]: (421)
+              - paragraph [ref=e174]: By Maison Lino
+              - paragraph [ref=e175]: Lightweight summer linen shirt with mother-of-pearl buttons. Breathable open wea…
+              - generic [ref=e176]:
+                - generic [ref=e177]:
+                  - generic [ref=e178]: $44.99
+                  - generic [ref=e179]: In stock
+                - link "View Details" [ref=e181] [cursor=pointer]:
+                  - /url: /products/4
+          - generic [ref=e182]:
+            - link "🩱 👕 Clothing" [ref=e183] [cursor=pointer]:
+              - /url: /products/5
+              - generic [ref=e184]:
+                - text: 🩱
+                - generic [ref=e185]: 👕 Clothing
+            - generic [ref=e186]:
+              - link [ref=e187] [cursor=pointer]:
+                - /url: /products/5
+                - heading "High-Waist Yoga Leggings" [level=3] [ref=e188]
+              - generic [ref=e189]:
+                - generic [ref=e190]:
+                  - generic [ref=e191]:
+                    - text: ★
+                    - generic [ref=e192]: ★
+                  - generic [ref=e193]:
+                    - text: ★
+                    - generic [ref=e194]: ★
+                  - generic [ref=e195]:
+                    - text: ★
+                    - generic [ref=e196]: ★
+                  - generic [ref=e197]:
+                    - text: ★
+                    - generic [ref=e198]: ★
+                  - generic [ref=e199]:
+                    - text: ★
+                    - generic [ref=e200]: ★
+                - generic [ref=e201]: "4.8"
+                - generic [ref=e202]: (2,107)
+              - paragraph [ref=e203]: By FlexForm Athletic
+              - paragraph [ref=e204]: Four-way stretch 78% nylon 22% spandex fabric with moisture-wicking and squat-pr…
+              - generic [ref=e205]:
+                - generic [ref=e206]:
+                  - generic [ref=e207]: $42.99
+                  - generic [ref=e208]: In stock
+                - link "View Details" [ref=e210] [cursor=pointer]:
+                  - /url: /products/5
+          - generic [ref=e211]:
+            - link "🧶 👕 Clothing" [ref=e212] [cursor=pointer]:
+              - /url: /products/6
+              - generic [ref=e213]:
+                - text: 🧶
+                - generic [ref=e214]: 👕 Clothing
+            - generic [ref=e215]:
+              - link [ref=e216] [cursor=pointer]:
+                - /url: /products/6
+                - heading "Merino Wool Sweater" [level=3] [ref=e217]
+              - generic [ref=e218]:
+                - generic [ref=e219]:
+                  - generic [ref=e220]:
+                    - text: ★
+                    - generic [ref=e221]: ★
+                  - generic [ref=e222]:
+                    - text: ★
+                    - generic [ref=e223]: ★
+                  - generic [ref=e224]:
+                    - text: ★
+                    - generic [ref=e225]: ★
+                  - generic [ref=e226]:
+                    - text: ★
+                    - generic [ref=e227]: ★
+                  - generic [ref=e228]:
+                    - text: ★
+                    - generic [ref=e229]: ★
+                - generic [ref=e230]: "4.6"
+                - generic [ref=e231]: (389)
+              - paragraph [ref=e232]: By PureWool NZ
+              - paragraph [ref=e233]: Fine-knit 18.5 micron Merino wool sweater. Naturally temperature-regulating — wa…
+              - generic [ref=e234]:
+                - generic [ref=e235]:
+                  - generic [ref=e236]: $89.99
+                  - generic [ref=e237]: In stock
+                - link "View Details" [ref=e239] [cursor=pointer]:
+                  - /url: /products/6
+          - generic [ref=e240]:
+            - link "🧥 👕 Clothing" [ref=e241] [cursor=pointer]:
+              - /url: /products/7
+              - generic [ref=e242]:
+                - text: 🧥
+                - generic [ref=e243]: 👕 Clothing
+            - generic [ref=e244]:
+              - link [ref=e245] [cursor=pointer]:
+                - /url: /products/7
+                - heading "Waterproof Windbreaker Jacket" [level=3] [ref=e246]
+              - generic [ref=e247]:
+                - generic [ref=e248]:
+                  - generic [ref=e249]:
+                    - text: ★
+                    - generic [ref=e250]: ★
+                  - generic [ref=e251]:
+                    - text: ★
+                    - generic [ref=e252]: ★
+                  - generic [ref=e253]:
+                    - text: ★
+                    - generic [ref=e254]: ★
+                  - generic [ref=e255]:
+                    - text: ★
+                    - generic [ref=e256]: ★
+                  - generic [ref=e257]:
+                    - text: ★
+                    - generic [ref=e258]: ★
+                - generic [ref=e259]: "4.5"
+                - generic [ref=e260]: (567)
+              - paragraph [ref=e261]: By StormShield Outdoor
+              - paragraph [ref=e262]: Lightweight packable windbreaker with 10,000mm hydrostatic head rating and 8,000…
+              - generic [ref=e263]:
+                - generic [ref=e264]:
+                  - generic [ref=e265]: $74.99
+                  - generic [ref=e266]: In stock
+                - link "View Details" [ref=e268] [cursor=pointer]:
+                  - /url: /products/7
+          - generic [ref=e269]:
+            - link "🏃 👕 Clothing" [ref=e270] [cursor=pointer]:
+              - /url: /products/8
+              - generic [ref=e271]:
+                - text: 🏃
+                - generic [ref=e272]: 👕 Clothing
+            - generic [ref=e273]:
+              - link [ref=e274] [cursor=pointer]:
+                - /url: /products/8
+                - heading "Compression Running Tights" [level=3] [ref=e275]
+              - generic [ref=e276]:
+                - generic [ref=e277]:
+                  - generic [ref=e278]:
+                    - text: ★
+                    - generic [ref=e279]: ★
+                  - generic [ref=e280]:
+                    - text: ★
+                    - generic [ref=e281]: ★
+                  - generic [ref=e282]:
+                    - text: ★
+                    - generic [ref=e283]: ★
+                  - generic [ref=e284]:
+                    - text: ★
+                    - generic [ref=e285]: ★
+                  - generic [ref=e286]:
+                    - text: ★
+                    - generic [ref=e287]: ★
+                - generic [ref=e288]: "4.4"
+                - generic [ref=e289]: (712)
+              - paragraph [ref=e290]: By KineticFit
+              - paragraph [ref=e291]: Graduated compression running tights (15–20 mmHg) for improved circulation and f…
+              - generic [ref=e292]:
+                - generic [ref=e293]:
+                  - generic [ref=e294]: $54.99
+                  - generic [ref=e295]: In stock
+                - link "View Details" [ref=e297] [cursor=pointer]:
+                  - /url: /products/8
+          - generic [ref=e298]:
+            - link "👟 🏃 Sports" [ref=e299] [cursor=pointer]:
+              - /url: /products/9
+              - generic [ref=e300]:
+                - text: 👟
+                - generic [ref=e301]: 🏃 Sports
+            - generic [ref=e302]:
+              - link [ref=e303] [cursor=pointer]:
+                - /url: /products/9
+                - heading "AeroStride Pro Running Shoes" [level=3] [ref=e304]
+              - generic [ref=e305]:
+                - generic [ref=e306]:
+                  - generic [ref=e307]:
+                    - text: ★
+                    - generic [ref=e308]: ★
+                  - generic [ref=e309]:
+                    - text: ★
+                    - generic [ref=e310]: ★
+                  - generic [ref=e311]:
+                    - text: ★
+                    - generic [ref=e312]: ★
+                  - generic [ref=e313]:
+                    - text: ★
+                    - generic [ref=e314]: ★
+                  - generic [ref=e315]:
+                    - text: ★
+                    - generic [ref=e316]: ★
+                - generic [ref=e317]: "4.6"
+                - generic [ref=e318]: (1,843)
+              - paragraph [ref=e319]: By PaceForge Athletics
+              - paragraph [ref=e320]: Lightweight road-running shoes featuring AeroFoam+ responsive midsole (30% more …
+              - generic [ref=e321]:
+                - generic [ref=e322]:
+                  - generic [ref=e323]: $89.99
+                  - generic [ref=e324]: In stock
+                - link "View Details" [ref=e326] [cursor=pointer]:
+                  - /url: /products/9
+          - generic [ref=e327]:
+            - link "🥾 🏃 Sports" [ref=e328] [cursor=pointer]:
+              - /url: /products/10
+              - generic [ref=e329]:
+                - text: 🥾
+                - generic [ref=e330]: 🏃 Sports
+            - generic [ref=e331]:
+              - link [ref=e332] [cursor=pointer]:
+                - /url: /products/10
+                - heading "TerraTrek XT Trail Running Shoes" [level=3] [ref=e333]
+              - generic [ref=e334]:
+                - generic [ref=e335]:
+                  - generic [ref=e336]:
+                    - text: ★
+                    - generic [ref=e337]: ★
+                  - generic [ref=e338]:
+                    - text: ★
+                    - generic [ref=e339]: ★
+                  - generic [ref=e340]:
+                    - text: ★
+                    - generic [ref=e341]: ★
+                  - generic [ref=e342]:
+                    - text: ★
+                    - generic [ref=e343]: ★
+                  - generic [ref=e344]:
+                    - text: ★
+                    - generic [ref=e345]: ★
+                - generic [ref=e346]: "4.8"
+                - generic [ref=e347]: (976)
+              - paragraph [ref=e348]: By TerraTrek
+              - paragraph [ref=e349]: Aggressive 5mm multi-directional lugged outsole for off-road grip on mud, gravel…
+              - generic [ref=e350]:
+                - generic [ref=e351]:
+                  - generic [ref=e352]: $109.99
+                  - generic [ref=e353]: In stock
+                - link "View Details" [ref=e355] [cursor=pointer]:
+                  - /url: /products/10
+          - generic [ref=e356]:
+            - link "👟 🏃 Sports" [ref=e357] [cursor=pointer]:
+              - /url: /products/11
+              - generic [ref=e358]:
+                - text: 👟
+                - generic [ref=e359]: 🏃 Sports
+            - generic [ref=e360]:
+              - link [ref=e361] [cursor=pointer]:
+                - /url: /products/11
+                - heading "ComfortStep Daily Walking Shoes" [level=3] [ref=e362]
+              - generic [ref=e363]:
+                - generic [ref=e364]:
+                  - generic [ref=e365]:
+                    - text: ★
+                    - generic [ref=e366]: ★
+                  - generic [ref=e367]:
+                    - text: ★
+                    - generic [ref=e368]: ★
+                  - generic [ref=e369]:
+                    - text: ★
+                    - generic [ref=e370]: ★
+                  - generic [ref=e371]:
+                    - text: ★
+                    - generic [ref=e372]: ★
+                  - generic [ref=e373]:
+                    - text: ★
+                    - generic [ref=e374]: ★
+                - generic [ref=e375]: "4.9"
+                - generic [ref=e376]: (2,187)
+              - paragraph [ref=e377]: By StepEasy
+              - paragraph [ref=e378]: Everyday walking shoes engineered for all-day comfort with CloudCushion memory f…
+              - generic [ref=e379]:
+                - generic [ref=e380]:
+                  - generic [ref=e381]: $79.99
+                  - generic [ref=e382]: In stock
+                - link "View Details" [ref=e384] [cursor=pointer]:
+                  - /url: /products/11
+          - generic [ref=e385]:
+            - link "🏀 🏃 Sports" [ref=e386] [cursor=pointer]:
+              - /url: /products/12
+              - generic [ref=e387]:
+                - text: 🏀
+                - generic [ref=e388]: 🏃 Sports
+            - generic [ref=e389]:
+              - link [ref=e390] [cursor=pointer]:
+                - /url: /products/12
+                - heading "CourtKing Elite Basketball Shoes" [level=3] [ref=e391]
+              - generic [ref=e392]:
+                - generic [ref=e393]:
+                  - generic [ref=e394]:
+                    - text: ★
+                    - generic [ref=e395]: ★
+                  - generic [ref=e396]:
+                    - text: ★
+                    - generic [ref=e397]: ★
+                  - generic [ref=e398]:
+                    - text: ★
+                    - generic [ref=e399]: ★
+                  - generic [ref=e400]:
+                    - text: ★
+                    - generic [ref=e401]: ★
+                  - generic [ref=e402]:
+                    - text: ★
+                    - generic [ref=e403]: ★
+                - generic [ref=e404]: "4.4"
+                - generic [ref=e405]: (654)
+              - paragraph [ref=e406]: By CourtKing
+              - paragraph [ref=e407]: High-top basketball shoes with full-length Zoom Air cushioning, herringbone outs…
+              - generic [ref=e408]:
+                - generic [ref=e409]:
+                  - generic [ref=e410]: $129.99
+                  - generic [ref=e411]: In stock
+                - link "View Details" [ref=e413] [cursor=pointer]:
+                  - /url: /products/12
+          - generic [ref=e414]:
+            - link "🥾 🏃 Sports" [ref=e415] [cursor=pointer]:
+              - /url: /products/13
+              - generic [ref=e416]:
+                - text: 🥾
+                - generic [ref=e417]: 🏃 Sports
+            - generic [ref=e418]:
+              - link [ref=e419] [cursor=pointer]:
+                - /url: /products/13
+                - heading "SummitGuard Pro Hiking Boots" [level=3] [ref=e420]
+              - generic [ref=e421]:
+                - generic [ref=e422]:
+                  - generic [ref=e423]:
+                    - text: ★
+                    - generic [ref=e424]: ★
+                  - generic [ref=e425]:
+                    - text: ★
+                    - generic [ref=e426]: ★
+                  - generic [ref=e427]:
+                    - text: ★
+                    - generic [ref=e428]: ★
+                  - generic [ref=e429]:
+                    - text: ★
+                    - generic [ref=e430]: ★
+                  - generic [ref=e431]:
+                    - text: ★
+                    - generic [ref=e432]: ★
+                - generic [ref=e433]: "4.7"
+                - generic [ref=e434]: (789)
+              - paragraph [ref=e435]: By SummitGuard
+              - paragraph [ref=e436]: Full-grain leather and Cordura nylon hiking boot with GORE-TEX Extended Comfort …
+              - generic [ref=e437]:
+                - generic [ref=e438]:
+                  - generic [ref=e439]: $149.99
+                  - generic [ref=e440]: In stock
+                - link "View Details" [ref=e442] [cursor=pointer]:
+                  - /url: /products/13
+          - generic [ref=e443]:
+            - link "💪 🏃 Sports" [ref=e444] [cursor=pointer]:
+              - /url: /products/14
+              - generic [ref=e445]:
+                - text: 💪
+                - generic [ref=e446]: 🏃 Sports
+            - generic [ref=e447]:
+              - link [ref=e448] [cursor=pointer]:
+                - /url: /products/14
+                - heading "FlexForce X3 Cross Training Shoes" [level=3] [ref=e449]
+              - generic [ref=e450]:
+                - generic [ref=e451]:
+                  - generic [ref=e452]:
+                    - text: ★
+                    - generic [ref=e453]: ★
+                  - generic [ref=e454]:
+                    - text: ★
+                    - generic [ref=e455]: ★
+                  - generic [ref=e456]:
+                    - text: ★
+                    - generic [ref=e457]: ★
+                  - generic [ref=e458]:
+                    - text: ★
+                    - generic [ref=e459]: ★
+                  - generic [ref=e460]:
+                    - text: ★
+                    - generic [ref=e461]: ★
+                - generic [ref=e462]: "4.5"
+                - generic [ref=e463]: (1,234)
+              - paragraph [ref=e464]: By FlexForce
+              - paragraph [ref=e465]: Versatile cross-training shoes engineered for weightlifting, HIIT, box jumps, an…
+              - generic [ref=e466]:
+                - generic [ref=e467]:
+                  - generic [ref=e468]: $99.99
+                  - generic [ref=e469]: In stock
+                - link "View Details" [ref=e471] [cursor=pointer]:
+                  - /url: /products/14
+          - generic [ref=e472]:
+            - link "🚴 🏃 Sports" [ref=e473] [cursor=pointer]:
+              - /url: /products/15
+              - generic [ref=e474]:
+                - text: 🚴
+                - generic [ref=e475]: 🏃 Sports
+            - generic [ref=e476]:
+              - link [ref=e477] [cursor=pointer]:
+                - /url: /products/15
+                - heading "SpeedClip Carbon Cycling Shoes" [level=3] [ref=e478]
+              - generic [ref=e479]:
+                - generic [ref=e480]:
+                  - generic [ref=e481]:
+                    - text: ★
+                    - generic [ref=e482]: ★
+                  - generic [ref=e483]:
+                    - text: ★
+                    - generic [ref=e484]: ★
+                  - generic [ref=e485]:
+                    - text: ★
+                    - generic [ref=e486]: ★
+                  - generic [ref=e487]:
+                    - text: ★
+                    - generic [ref=e488]: ★
+                  - generic [ref=e489]:
+                    - text: ★
+                    - generic [ref=e490]: ★
+                - generic [ref=e491]: "4.3"
+                - generic [ref=e492]: (445)
+              - paragraph [ref=e493]: By VeloCarbon
+              - paragraph [ref=e494]: Stiff carbon fibre sole cycling shoes (9/10 stiffness index) for road cycling an…
+              - generic [ref=e495]:
+                - generic [ref=e496]:
+                  - generic [ref=e497]: $139.99
+                  - generic [ref=e498]: In stock
+                - link "View Details" [ref=e500] [cursor=pointer]:
+                  - /url: /products/15
+          - generic [ref=e501]:
+            - link "🧘 🏃 Sports" [ref=e502] [cursor=pointer]:
+              - /url: /products/16
+              - generic [ref=e503]:
+                - text: 🧘
+                - generic [ref=e504]: 🏃 Sports
+            - generic [ref=e505]:
+              - link [ref=e506] [cursor=pointer]:
+                - /url: /products/16
+                - heading "Yoga Mat" [level=3] [ref=e507]
+              - generic [ref=e508]:
+                - generic [ref=e509]:
+                  - generic [ref=e510]:
+                    - text: ★
+                    - generic [ref=e511]: ★
+                  - generic [ref=e512]:
+                    - text: ★
+                    - generic [ref=e513]: ★
+                  - generic [ref=e514]:
+                    - text: ★
+                    - generic [ref=e515]: ★
+                  - generic [ref=e516]:
+                    - text: ★
+                    - generic [ref=e517]: ★
+                  - generic [ref=e518]:
+                    - text: ★
+                    - generic [ref=e519]: ★
+                - generic [ref=e520]: "4.7"
+                - generic [ref=e521]: (1,543)
+              - paragraph [ref=e522]: By ZenBase
+              - paragraph [ref=e523]: Extra-thick eco-friendly TPE mat with dual-layer non-slip texture and alignment …
+              - generic [ref=e524]:
+                - generic [ref=e525]:
+                  - generic [ref=e526]: $39.99
+                  - generic [ref=e527]: In stock
+                - link "View Details" [ref=e529] [cursor=pointer]:
+                  - /url: /products/16
+          - generic [ref=e530]:
+            - link "💪 🏃 Sports" [ref=e531] [cursor=pointer]:
+              - /url: /products/17
+              - generic [ref=e532]:
+                - text: 💪
+                - generic [ref=e533]: 🏃 Sports
+            - generic [ref=e534]:
+              - link [ref=e535] [cursor=pointer]:
+                - /url: /products/17
+                - heading "Resistance Bands Set" [level=3] [ref=e536]
+              - generic [ref=e537]:
+                - generic [ref=e538]:
+                  - generic [ref=e539]:
+                    - text: ★
+                    - generic [ref=e540]: ★
+                  - generic [ref=e541]:
+                    - text: ★
+                    - generic [ref=e542]: ★
+                  - generic [ref=e543]:
+                    - text: ★
+                    - generic [ref=e544]: ★
+                  - generic [ref=e545]:
+                    - text: ★
+                    - generic [ref=e546]: ★
+                  - generic [ref=e547]:
+                    - text: ★
+                    - generic [ref=e548]: ★
+                - generic [ref=e549]: "4.5"
+                - generic [ref=e550]: (2,341)
+              - paragraph [ref=e551]: By PowerBand
+              - paragraph [ref=e552]: Set of 5 latex-free TPE resistance bands (5–40 lbs). Door anchor, foam handles, …
+              - generic [ref=e553]:
+                - generic [ref=e554]:
+                  - generic [ref=e555]: $27.99
+                  - generic [ref=e556]: In stock
+                - link "View Details" [ref=e558] [cursor=pointer]:
+                  - /url: /products/17
+          - generic [ref=e559]:
+            - link "🥤 🏃 Sports" [ref=e560] [cursor=pointer]:
+              - /url: /products/18
+              - generic [ref=e561]:
+                - text: 🥤
+                - generic [ref=e562]: 🏃 Sports
+            - generic [ref=e563]:
+              - link [ref=e564] [cursor=pointer]:
+                - /url: /products/18
+                - heading "Sports Water Bottle" [level=3] [ref=e565]
+              - generic [ref=e566]:
+                - generic [ref=e567]:
+                  - generic [ref=e568]:
+                    - text: ★
+                    - generic [ref=e569]: ★
+                  - generic [ref=e570]:
+                    - text: ★
+                    - generic [ref=e571]: ★
+                  - generic [ref=e572]:
+                    - text: ★
+                    - generic [ref=e573]: ★
+                  - generic [ref=e574]:
+                    - text: ★
+                    - generic [ref=e575]: ★
+                  - generic [ref=e576]:
+                    - text: ★
+                    - generic [ref=e577]: ★
+                - generic [ref=e578]: "4.6"
+                - generic [ref=e579]: (3,210)
+              - paragraph [ref=e580]: By HydroCore
+              - paragraph [ref=e581]: Insulated double-wall stainless steel sports bottle. Keeps cold 24h, hot 12h. Le…
+              - generic [ref=e582]:
+                - generic [ref=e583]:
+                  - generic [ref=e584]: $24.99
+                  - generic [ref=e585]: In stock
+                - link "View Details" [ref=e587] [cursor=pointer]:
+                  - /url: /products/18
+          - generic [ref=e588]:
+            - link "🎒 🎒 Bags" [ref=e589] [cursor=pointer]:
+              - /url: /products/19
+              - generic [ref=e590]:
+                - text: 🎒
+                - generic [ref=e591]: 🎒 Bags
+            - generic [ref=e592]:
+              - link [ref=e593] [cursor=pointer]:
+                - /url: /products/19
+                - heading "Laptop Backpack" [level=3] [ref=e594]
+              - generic [ref=e595]:
+                - generic [ref=e596]:
+                  - generic [ref=e597]:
+                    - text: ★
+                    - generic [ref=e598]: ★
+                  - generic [ref=e599]:
+                    - text: ★
+                    - generic [ref=e600]: ★
+                  - generic [ref=e601]:
+                    - text: ★
+                    - generic [ref=e602]: ★
+                  - generic [ref=e603]:
+                    - text: ★
+                    - generic [ref=e604]: ★
+                  - generic [ref=e605]:
+                    - text: ★
+                    - generic [ref=e606]: ★
+                - generic [ref=e607]: "4.5"
+                - generic [ref=e608]: (1,876)
+              - paragraph [ref=e609]: By PackPro
+              - paragraph [ref=e610]: Water-resistant 600D polyester backpack with padded 15.6" laptop sleeve, anti-th…
+              - generic [ref=e611]:
+                - generic [ref=e612]:
+                  - generic [ref=e613]: $54.99
+                  - generic [ref=e614]: In stock
+                - link "View Details" [ref=e616] [cursor=pointer]:
+                  - /url: /products/19
+          - generic [ref=e617]:
+            - link "👜 🎒 Bags" [ref=e618] [cursor=pointer]:
+              - /url: /products/20
+              - generic [ref=e619]:
+                - text: 👜
+                - generic [ref=e620]: 🎒 Bags
+            - generic [ref=e621]:
+              - link [ref=e622] [cursor=pointer]:
+                - /url: /products/20
+                - heading "Leather Tote Bag" [level=3] [ref=e623]
+              - generic [ref=e624]:
+                - generic [ref=e625]:
+                  - generic [ref=e626]:
+                    - text: ★
+                    - generic [ref=e627]: ★
+                  - generic [ref=e628]:
+                    - text: ★
+                    - generic [ref=e629]: ★
+                  - generic [ref=e630]:
+                    - text: ★
+                    - generic [ref=e631]: ★
+                  - generic [ref=e632]:
+                    - text: ★
+                    - generic [ref=e633]: ★
+                  - generic [ref=e634]:
+                    - text: ★
+                    - generic [ref=e635]: ★
+                - generic [ref=e636]: "4.6"
+                - generic [ref=e637]: (543)
+              - paragraph [ref=e638]: By Artisan & Co.
+              - paragraph [ref=e639]: Full-grain vegetable-tanned leather tote. Reinforced stitching, magnetic snap cl…
+              - generic [ref=e640]:
+                - generic [ref=e641]:
+                  - generic [ref=e642]: $129.99
+                  - generic [ref=e643]: In stock
+                - link "View Details" [ref=e645] [cursor=pointer]:
+                  - /url: /products/20
+          - generic [ref=e646]:
+            - link "👝 🎒 Bags" [ref=e647] [cursor=pointer]:
+              - /url: /products/21
+              - generic [ref=e648]:
+                - text: 👝
+                - generic [ref=e649]: 🎒 Bags
+            - generic [ref=e650]:
+              - link [ref=e651] [cursor=pointer]:
+                - /url: /products/21
+                - heading "Canvas Crossbody Bag" [level=3] [ref=e652]
+              - generic [ref=e653]:
+                - generic [ref=e654]:
+                  - generic [ref=e655]:
+                    - text: ★
+                    - generic [ref=e656]: ★
+                  - generic [ref=e657]:
+                    - text: ★
+                    - generic [ref=e658]: ★
+                  - generic [ref=e659]:
+                    - text: ★
+                    - generic [ref=e660]: ★
+                  - generic [ref=e661]:
+                    - text: ★
+                    - generic [ref=e662]: ★
+                  - generic [ref=e663]:
+                    - text: ★
+                    - generic [ref=e664]: ★
+                - generic [ref=e665]: "4.4"
+                - generic [ref=e666]: (678)
+              - paragraph [ref=e667]: By Fieldwork Goods
+              - paragraph [ref=e668]: Waxed canvas crossbody with antique brass hardware, adjustable webbing strap, an…
+              - generic [ref=e669]:
+                - generic [ref=e670]:
+                  - generic [ref=e671]: $49.99
+                  - generic [ref=e672]: In stock
+                - link "View Details" [ref=e674] [cursor=pointer]:
+                  - /url: /products/21
+          - generic [ref=e675]:
+            - link "🧳 🎒 Bags" [ref=e676] [cursor=pointer]:
+              - /url: /products/22
+              - generic [ref=e677]:
+                - text: 🧳
+                - generic [ref=e678]: 🎒 Bags
+            - generic [ref=e679]:
+              - link [ref=e680] [cursor=pointer]:
+                - /url: /products/22
+                - heading "Travel Duffel Bag" [level=3] [ref=e681]
+              - generic [ref=e682]:
+                - generic [ref=e683]:
+                  - generic [ref=e684]:
+                    - text: ★
+                    - generic [ref=e685]: ★
+                  - generic [ref=e686]:
+                    - text: ★
+                    - generic [ref=e687]: ★
+                  - generic [ref=e688]:
+                    - text: ★
+                    - generic [ref=e689]: ★
+                  - generic [ref=e690]:
+                    - text: ★
+                    - generic [ref=e691]: ★
+                  - generic [ref=e692]:
+                    - text: ★
+                    - generic [ref=e693]: ★
+                - generic [ref=e694]: "4.7"
+                - generic [ref=e695]: (892)
+              - paragraph [ref=e696]: By ExpeditionGear
+              - paragraph [ref=e697]: Military-grade 1000D Cordura nylon duffel with lockable zips, removable padded s…
+              - generic [ref=e698]:
+                - generic [ref=e699]:
+                  - generic [ref=e700]: $89.99
+                  - generic [ref=e701]: In stock
+                - link "View Details" [ref=e703] [cursor=pointer]:
+                  - /url: /products/22
+          - generic [ref=e704]:
+            - link "🏋️ 🎒 Bags" [ref=e705] [cursor=pointer]:
+              - /url: /products/23
+              - generic [ref=e706]:
+                - text: 🏋️
+                - generic [ref=e707]: 🎒 Bags
+            - generic [ref=e708]:
+              - link [ref=e709] [cursor=pointer]:
+                - /url: /products/23
+                - heading "Gym Duffle Bag" [level=3] [ref=e710]
+              - generic [ref=e711]:
+                - generic [ref=e712]:
+                  - generic [ref=e713]:
+                    - text: ★
+                    - generic [ref=e714]: ★
+                  - generic [ref=e715]:
+                    - text: ★
+                    - generic [ref=e716]: ★
+                  - generic [ref=e717]:
+                    - text: ★
+                    - generic [ref=e718]: ★
+                  - generic [ref=e719]:
+                    - text: ★
+                    - generic [ref=e720]: ★
+                  - generic [ref=e721]:
+                    - text: ★
+                    - generic [ref=e722]: ★
+                - generic [ref=e723]: "4.3"
+                - generic [ref=e724]: (1,123)
+              - paragraph [ref=e725]: By IronGrip
+              - paragraph [ref=e726]: Dedicated gym bag with ventilated wet/dry shoe pocket, interior laundry bag, and…
+              - generic [ref=e727]:
+                - generic [ref=e728]:
+                  - generic [ref=e729]: $44.99
+                  - generic [ref=e730]: In stock
+                - link "View Details" [ref=e732] [cursor=pointer]:
+                  - /url: /products/23
+          - generic [ref=e733]:
+            - link "🎧 ⚡ Electronics" [ref=e734] [cursor=pointer]:
+              - /url: /products/24
+              - generic [ref=e735]:
+                - text: 🎧
+                - generic [ref=e736]: ⚡ Electronics
+            - generic [ref=e737]:
+              - link [ref=e738] [cursor=pointer]:
+                - /url: /products/24
+                - heading "Wireless Bluetooth Headphones" [level=3] [ref=e739]
+              - generic [ref=e740]:
+                - generic [ref=e741]:
+                  - generic [ref=e742]:
+                    - text: ★
+                    - generic [ref=e743]: ★
+                  - generic [ref=e744]:
+                    - text: ★
+                    - generic [ref=e745]: ★
+                  - generic [ref=e746]:
+                    - text: ★
+                    - generic [ref=e747]: ★
+                  - generic [ref=e748]:
+                    - text: ★
+                    - generic [ref=e749]: ★
+                  - generic [ref=e750]:
+                    - text: ★
+                    - generic [ref=e751]: ★
+                - generic [ref=e752]: "4.5"
+                - generic [ref=e753]: (3,421)
+              - paragraph [ref=e754]: By SoundCraft
+              - paragraph [ref=e755]: Active Noise Cancelling headphones with 40mm custom-tuned drivers, 30-hour batte…
+              - generic [ref=e756]:
+                - generic [ref=e757]:
+                  - generic [ref=e758]: $79.99
+                  - generic [ref=e759]: In stock
+                - link "View Details" [ref=e761] [cursor=pointer]:
+                  - /url: /products/24
+          - generic [ref=e762]:
+            - link "⌨️ ⚡ Electronics" [ref=e763] [cursor=pointer]:
+              - /url: /products/25
+              - generic [ref=e764]:
+                - text: ⌨️
+                - generic [ref=e765]: ⚡ Electronics
+            - generic [ref=e766]:
+              - link [ref=e767] [cursor=pointer]:
+                - /url: /products/25
+                - heading "Mechanical Keyboard" [level=3] [ref=e768]
+              - generic [ref=e769]:
+                - generic [ref=e770]:
+                  - generic [ref=e771]:
+                    - text: ★
+                    - generic [ref=e772]: ★
+                  - generic [ref=e773]:
+                    - text: ★
+                    - generic [ref=e774]: ★
+                  - generic [ref=e775]:
+                    - text: ★
+                    - generic [ref=e776]: ★
+                  - generic [ref=e777]:
+                    - text: ★
+                    - generic [ref=e778]: ★
+                  - generic [ref=e779]:
+                    - text: ★
+                    - generic [ref=e780]: ★
+                - generic [ref=e781]: "4.7"
+                - generic [ref=e782]: (1,234)
+              - paragraph [ref=e783]: By KeyLab
+              - paragraph [ref=e784]: TKL (87-key) layout with hot-swap PCB sockets, per-key RGB backlight, gasket-mou…
+              - generic [ref=e785]:
+                - generic [ref=e786]:
+                  - generic [ref=e787]: $129.99
+                  - generic [ref=e788]: In stock
+                - link "View Details" [ref=e790] [cursor=pointer]:
+                  - /url: /products/25
+          - generic [ref=e791]:
+            - link "⌚ ⚡ Electronics" [ref=e792] [cursor=pointer]:
+              - /url: /products/26
+              - generic [ref=e793]:
+                - text: ⌚
+                - generic [ref=e794]: ⚡ Electronics
+            - generic [ref=e795]:
+              - link [ref=e796] [cursor=pointer]:
+                - /url: /products/26
+                - heading "Smart Watch" [level=3] [ref=e797]
+              - generic [ref=e798]:
+                - generic [ref=e799]:
+                  - generic [ref=e800]:
+                    - text: ★
+                    - generic [ref=e801]: ★
+                  - generic [ref=e802]:
+                    - text: ★
+                    - generic [ref=e803]: ★
+                  - generic [ref=e804]:
+                    - text: ★
+                    - generic [ref=e805]: ★
+                  - generic [ref=e806]:
+                    - text: ★
+                    - generic [ref=e807]: ★
+                  - generic [ref=e808]:
+                    - text: ★
+                    - generic [ref=e809]: ★
+                - generic [ref=e810]: "4.4"
+                - generic [ref=e811]: (2,187)
+              - paragraph [ref=e812]: By ChronoTech
+              - paragraph [ref=e813]: 1.4" AMOLED always-on display, built-in GPS + GLONASS, optical heart-rate + SpO2…
+              - generic [ref=e814]:
+                - generic [ref=e815]:
+                  - generic [ref=e816]: $149.99
+                  - generic [ref=e817]: In stock
+                - link "View Details" [ref=e819] [cursor=pointer]:
+                  - /url: /products/26
+          - generic [ref=e820]:
+            - link "🔋 ⚡ Electronics" [ref=e821] [cursor=pointer]:
+              - /url: /products/27
+              - generic [ref=e822]:
+                - text: 🔋
+                - generic [ref=e823]: ⚡ Electronics
+            - generic [ref=e824]:
+              - link [ref=e825] [cursor=pointer]:
+                - /url: /products/27
+                - heading "Portable Charger" [level=3] [ref=e826]
+              - generic [ref=e827]:
+                - generic [ref=e828]:
+                  - generic [ref=e829]:
+                    - text: ★
+                    - generic [ref=e830]: ★
+                  - generic [ref=e831]:
+                    - text: ★
+                    - generic [ref=e832]: ★
+                  - generic [ref=e833]:
+                    - text: ★
+                    - generic [ref=e834]: ★
+                  - generic [ref=e835]:
+                    - text: ★
+                    - generic [ref=e836]: ★
+                  - generic [ref=e837]:
+                    - text: ★
+                    - generic [ref=e838]: ★
+                - generic [ref=e839]: "4.6"
+                - generic [ref=e840]: (4,521)
+              - paragraph [ref=e841]: By ChargePro
+              - paragraph [ref=e842]: Fast-charge power bank with 65W GaN USB-C PD output, dual USB-A 18W QC3.0, simul…
+              - generic [ref=e843]:
+                - generic [ref=e844]:
+                  - generic [ref=e845]: $44.99
+                  - generic [ref=e846]: In stock
+                - link "View Details" [ref=e848] [cursor=pointer]:
+                  - /url: /products/27
+          - generic [ref=e849]:
+            - link "🖱️ ⚡ Electronics" [ref=e850] [cursor=pointer]:
+              - /url: /products/28
+              - generic [ref=e851]:
+                - text: 🖱️
+                - generic [ref=e852]: ⚡ Electronics
+            - generic [ref=e853]:
+              - link [ref=e854] [cursor=pointer]:
+                - /url: /products/28
+                - heading "Wireless Mouse" [level=3] [ref=e855]
+              - generic [ref=e856]:
+                - generic [ref=e857]:
+                  - generic [ref=e858]:
+                    - text: ★
+                    - generic [ref=e859]: ★
+                  - generic [ref=e860]:
+                    - text: ★
+                    - generic [ref=e861]: ★
+                  - generic [ref=e862]:
+                    - text: ★
+                    - generic [ref=e863]: ★
+                  - generic [ref=e864]:
+                    - text: ★
+                    - generic [ref=e865]: ★
+                  - generic [ref=e866]:
+                    - text: ★
+                    - generic [ref=e867]: ★
+                - generic [ref=e868]: "4.5"
+                - generic [ref=e869]: (2,876)
+              - paragraph [ref=e870]: By ClickMaster
+              - paragraph [ref=e871]: Ergonomic wireless mouse with silent Omron switches rated 10 million clicks, 400…
+              - generic [ref=e872]:
+                - generic [ref=e873]:
+                  - generic [ref=e874]: $34.99
+                  - generic [ref=e875]: In stock
+                - link "View Details" [ref=e877] [cursor=pointer]:
+                  - /url: /products/28
+          - generic [ref=e878]:
+            - link "🔊 ⚡ Electronics" [ref=e879] [cursor=pointer]:
+              - /url: /products/29
+              - generic [ref=e880]:
+                - text: 🔊
+                - generic [ref=e881]: ⚡ Electronics
+            - generic [ref=e882]:
+              - link [ref=e883] [cursor=pointer]:
+                - /url: /products/29
+                - heading "Bluetooth Speaker" [level=3] [ref=e884]
+              - generic [ref=e885]:
+                - generic [ref=e886]:
+                  - generic [ref=e887]:
+                    - text: ★
+                    - generic [ref=e888]: ★
+                  - generic [ref=e889]:
+                    - text: ★
+                    - generic [ref=e890]: ★
+                  - generic [ref=e891]:
+                    - text: ★
+                    - generic [ref=e892]: ★
+                  - generic [ref=e893]:
+                    - text: ★
+                    - generic [ref=e894]: ★
+                  - generic [ref=e895]:
+                    - text: ★
+                    - generic [ref=e896]: ★
+                - generic [ref=e897]: "4.6"
+                - generic [ref=e898]: (1,987)
+              - paragraph [ref=e899]: By BassField
+              - paragraph [ref=e900]: 360° surround sound with dual passive radiators and 2-tweeter + 1-woofer setup. …
+              - generic [ref=e901]:
+                - generic [ref=e902]:
+                  - generic [ref=e903]: $59.99
+                  - generic [ref=e904]: In stock
+                - link "View Details" [ref=e906] [cursor=pointer]:
+                  - /url: /products/29
+          - generic [ref=e907]:
+            - link "🎵 ⚡ Electronics" [ref=e908] [cursor=pointer]:
+              - /url: /products/30
+              - generic [ref=e909]:
+                - text: 🎵
+                - generic [ref=e910]: ⚡ Electronics
+            - generic [ref=e911]:
+              - link [ref=e912] [cursor=pointer]:
+                - /url: /products/30
+                - heading "True Wireless Earbuds" [level=3] [ref=e913]
+              - generic [ref=e914]:
+                - generic [ref=e915]:
+                  - generic [ref=e916]:
+                    - text: ★
+                    - generic [ref=e917]: ★
+                  - generic [ref=e918]:
+                    - text: ★
+                    - generic [ref=e919]: ★
+                  - generic [ref=e920]:
+                    - text: ★
+                    - generic [ref=e921]: ★
+                  - generic [ref=e922]:
+                    - text: ★
+                    - generic [ref=e923]: ★
+                  - generic [ref=e924]:
+                    - text: ★
+                    - generic [ref=e925]: ★
+                - generic [ref=e926]: "4.8"
+                - generic [ref=e927]: (5,632)
+              - paragraph [ref=e928]: By SoundPods
+              - paragraph [ref=e929]: True wireless earbuds with 10mm graphene drivers for Hi-Res audio, hybrid ANC (2…
+              - generic [ref=e930]:
+                - generic [ref=e931]:
+                  - generic [ref=e932]: $69.99
+                  - generic [ref=e933]: In stock
+                - link "View Details" [ref=e935] [cursor=pointer]:
+                  - /url: /products/30
+          - generic [ref=e936]:
+            - link "💻 ⚡ Electronics" [ref=e937] [cursor=pointer]:
+              - /url: /products/31
+              - generic [ref=e938]:
+                - text: 💻
+                - generic [ref=e939]: ⚡ Electronics
+            - generic [ref=e940]:
+              - link [ref=e941] [cursor=pointer]:
+                - /url: /products/31
+                - heading "Ergonomic Laptop Stand" [level=3] [ref=e942]
+              - generic [ref=e943]:
+                - generic [ref=e944]:
+                  - generic [ref=e945]:
+                    - text: ★
+                    - generic [ref=e946]: ★
+                  - generic [ref=e947]:
+                    - text: ★
+                    - generic [ref=e948]: ★
+                  - generic [ref=e949]:
+                    - text: ★
+                    - generic [ref=e950]: ★
+                  - generic [ref=e951]:
+                    - text: ★
+                    - generic [ref=e952]: ★
+                  - generic [ref=e953]:
+                    - text: ★
+                    - generic [ref=e954]: ★
+                - generic [ref=e955]: "4.7"
+                - generic [ref=e956]: (987)
+              - paragraph [ref=e957]: By DeskPro
+              - paragraph [ref=e958]: Adjustable aluminium laptop stand with 6 height levels (11–22cm) and 360° rotati…
+              - generic [ref=e959]:
+                - generic [ref=e960]:
+                  - generic [ref=e961]: $34.99
+                  - generic [ref=e962]: In stock
+                - link "View Details" [ref=e964] [cursor=pointer]:
+                  - /url: /products/31
+          - generic [ref=e965]:
+            - link "☕ 🏡 Home & Kitchen" [ref=e966] [cursor=pointer]:
+              - /url: /products/32
+              - generic [ref=e967]:
+                - text: ☕
+                - generic [ref=e968]: 🏡 Home & Kitchen
+            - generic [ref=e969]:
+              - link [ref=e970] [cursor=pointer]:
+                - /url: /products/32
+                - heading "Ceramic Coffee Mug Set" [level=3] [ref=e971]
+              - generic [ref=e972]:
+                - generic [ref=e973]:
+                  - generic [ref=e974]:
+                    - text: ★
+                    - generic [ref=e975]: ★
+                  - generic [ref=e976]:
+                    - text: ★
+                    - generic [ref=e977]: ★
+                  - generic [ref=e978]:
+                    - text: ★
+                    - generic [ref=e979]: ★
+                  - generic [ref=e980]:
+                    - text: ★
+                    - generic [ref=e981]: ★
+                  - generic [ref=e982]:
+                    - text: ★
+                    - generic [ref=e983]: ★
+                - generic [ref=e984]: "4.6"
+                - generic [ref=e985]: (876)
+              - paragraph [ref=e986]: By Clayworks Studio
+              - paragraph [ref=e987]: Set of handthrown stoneware mugs with reactive glaze finish. 12oz capacity, dish…
+              - generic [ref=e988]:
+                - generic [ref=e989]:
+                  - generic [ref=e990]: $39.99
+                  - generic [ref=e991]: In stock
+                - link "View Details" [ref=e993] [cursor=pointer]:
+                  - /url: /products/32
+          - generic [ref=e994]:
+            - link "🍶 🏡 Home & Kitchen" [ref=e995] [cursor=pointer]:
+              - /url: /products/33
+              - generic [ref=e996]:
+                - text: 🍶
+                - generic [ref=e997]: 🏡 Home & Kitchen
+            - generic [ref=e998]:
+              - link [ref=e999] [cursor=pointer]:
+                - /url: /products/33
+                - heading "Stainless Steel Water Bottle" [level=3] [ref=e1000]
+              - generic [ref=e1001]:
+                - generic [ref=e1002]:
+                  - generic [ref=e1003]:
+                    - text: ★
+                    - generic [ref=e1004]: ★
+                  - generic [ref=e1005]:
+                    - text: ★
+                    - generic [ref=e1006]: ★
+                  - generic [ref=e1007]:
+                    - text: ★
+                    - generic [ref=e1008]: ★
+                  - generic [ref=e1009]:
+                    - text: ★
+                    - generic [ref=e1010]: ★
+                  - generic [ref=e1011]:
+                    - text: ★
+                    - generic [ref=e1012]: ★
+                - generic [ref=e1013]: "4.5"
+                - generic [ref=e1014]: (2,341)
+              - paragraph [ref=e1015]: By PureVessel
+              - paragraph [ref=e1016]: Triple-wall vacuum insulated 18/8 stainless steel bottle. Keeps cold 48h, hot 24…
+              - generic [ref=e1017]:
+                - generic [ref=e1018]:
+                  - generic [ref=e1019]: $29.99
+                  - generic [ref=e1020]: In stock
+                - link "View Details" [ref=e1022] [cursor=pointer]:
+                  - /url: /products/33
+          - generic [ref=e1023]:
+            - link "🍽️ 🏡 Home & Kitchen" [ref=e1024] [cursor=pointer]:
+              - /url: /products/34
+              - generic [ref=e1025]:
+                - text: 🍽️
+                - generic [ref=e1026]: 🏡 Home & Kitchen
+            - generic [ref=e1027]:
+              - link [ref=e1028] [cursor=pointer]:
+                - /url: /products/34
+                - heading "Bamboo Cutting Board Set" [level=3] [ref=e1029]
+              - generic [ref=e1030]:
+                - generic [ref=e1031]:
+                  - generic [ref=e1032]:
+                    - text: ★
+                    - generic [ref=e1033]: ★
+                  - generic [ref=e1034]:
+                    - text: ★
+                    - generic [ref=e1035]: ★
+                  - generic [ref=e1036]:
+                    - text: ★
+                    - generic [ref=e1037]: ★
+                  - generic [ref=e1038]:
+                    - text: ★
+                    - generic [ref=e1039]: ★
+                  - generic [ref=e1040]:
+                    - text: ★
+                    - generic [ref=e1041]: ★
+                - generic [ref=e1042]: "4.7"
+                - generic [ref=e1043]: (654)
+              - paragraph [ref=e1044]: By GreenChop
+              - paragraph [ref=e1045]: 3-piece organic bamboo board set (S/M/L). Juice grooves, non-slip silicone feet,…
+              - generic [ref=e1046]:
+                - generic [ref=e1047]:
+                  - generic [ref=e1048]: $34.99
+                  - generic [ref=e1049]: In stock
+                - link "View Details" [ref=e1051] [cursor=pointer]:
+                  - /url: /products/34
+          - generic [ref=e1052]:
+            - link "🕯️ 🏡 Home & Kitchen" [ref=e1053] [cursor=pointer]:
+              - /url: /products/35
+              - generic [ref=e1054]:
+                - text: 🕯️
+                - generic [ref=e1055]: 🏡 Home & Kitchen
+            - generic [ref=e1056]:
+              - link [ref=e1057] [cursor=pointer]:
+                - /url: /products/35
+                - heading "Scented Soy Candle" [level=3] [ref=e1058]
+              - generic [ref=e1059]:
+                - generic [ref=e1060]:
+                  - generic [ref=e1061]:
+                    - text: ★
+                    - generic [ref=e1062]: ★
+                  - generic [ref=e1063]:
+                    - text: ★
+                    - generic [ref=e1064]: ★
+                  - generic [ref=e1065]:
+                    - text: ★
+                    - generic [ref=e1066]: ★
+                  - generic [ref=e1067]:
+                    - text: ★
+                    - generic [ref=e1068]: ★
+                  - generic [ref=e1069]:
+                    - text: ★
+                    - generic [ref=e1070]: ★
+                - generic [ref=e1071]: "4.5"
+                - generic [ref=e1072]: (1,123)
+              - paragraph [ref=e1073]: By WickCraft
+              - paragraph [ref=e1074]: Hand-poured 100% natural soy wax candle with unbleached cotton wick. Up to 60-ho…
+              - generic [ref=e1075]:
+                - generic [ref=e1076]:
+                  - generic [ref=e1077]: $22.99
+                  - generic [ref=e1078]: In stock
+                - link "View Details" [ref=e1080] [cursor=pointer]:
+                  - /url: /products/35
+          - generic [ref=e1081]:
+            - link "🛋️ 🏡 Home & Kitchen" [ref=e1082] [cursor=pointer]:
+              - /url: /products/36
+              - generic [ref=e1083]:
+                - text: 🛋️
+                - generic [ref=e1084]: 🏡 Home & Kitchen
+            - generic [ref=e1085]:
+              - link [ref=e1086] [cursor=pointer]:
+                - /url: /products/36
+                - heading "Throw Pillow Cover" [level=3] [ref=e1087]
+              - generic [ref=e1088]:
+                - generic [ref=e1089]:
+                  - generic [ref=e1090]:
+                    - text: ★
+                    - generic [ref=e1091]: ★
+                  - generic [ref=e1092]:
+                    - text: ★
+                    - generic [ref=e1093]: ★
+                  - generic [ref=e1094]:
+                    - text: ★
+                    - generic [ref=e1095]: ★
+                  - generic [ref=e1096]:
+                    - text: ★
+                    - generic [ref=e1097]: ★
+                  - generic [ref=e1098]:
+                    - text: ★
+                    - generic [ref=e1099]: ★
+                - generic [ref=e1100]: "4.3"
+                - generic [ref=e1101]: (543)
+              - paragraph [ref=e1102]: By HavenTextiles
+              - paragraph [ref=e1103]: Stonewashed linen-cotton blend pillow cover with invisible zip. Pre-washed for i…
+              - generic [ref=e1104]:
+                - generic [ref=e1105]:
+                  - generic [ref=e1106]: $18.99
+                  - generic [ref=e1107]: In stock
+                - link "View Details" [ref=e1109] [cursor=pointer]:
+                  - /url: /products/36
+          - generic [ref=e1110]:
+            - link "🪴 🏡 Home & Kitchen" [ref=e1111] [cursor=pointer]:
+              - /url: /products/37
+              - generic [ref=e1112]:
+                - text: 🪴
+                - generic [ref=e1113]: 🏡 Home & Kitchen
+            - generic [ref=e1114]:
+              - link [ref=e1115] [cursor=pointer]:
+                - /url: /products/37
+                - heading "Indoor Plant Pot Set" [level=3] [ref=e1116]
+              - generic [ref=e1117]:
+                - generic [ref=e1118]:
+                  - generic [ref=e1119]:
+                    - text: ★
+                    - generic [ref=e1120]: ★
+                  - generic [ref=e1121]:
+                    - text: ★
+                    - generic [ref=e1122]: ★
+                  - generic [ref=e1123]:
+                    - text: ★
+                    - generic [ref=e1124]: ★
+                  - generic [ref=e1125]:
+                    - text: ★
+                    - generic [ref=e1126]: ★
+                  - generic [ref=e1127]:
+                    - text: ★
+                    - generic [ref=e1128]: ★
+                - generic [ref=e1129]: "4.4"
+                - generic [ref=e1130]: (432)
+              - paragraph [ref=e1131]: By TerraForm Studio
+              - paragraph [ref=e1132]: Set of 3 minimalist pots with drainage holes and matching saucers. Frost-resista…
+              - generic [ref=e1133]:
+                - generic [ref=e1134]:
+                  - generic [ref=e1135]: $32.99
+                  - generic [ref=e1136]: In stock
+                - link "View Details" [ref=e1138] [cursor=pointer]:
+                  - /url: /products/37
+          - generic [ref=e1139]:
+            - link "💆 🌿 Wellness" [ref=e1140] [cursor=pointer]:
+              - /url: /products/38
+              - generic [ref=e1141]:
+                - text: 💆
+                - generic [ref=e1142]: 🌿 Wellness
+            - generic [ref=e1143]:
+              - link [ref=e1144] [cursor=pointer]:
+                - /url: /products/38
+                - heading "Essential Oil Diffuser" [level=3] [ref=e1145]
+              - generic [ref=e1146]:
+                - generic [ref=e1147]:
+                  - generic [ref=e1148]:
+                    - text: ★
+                    - generic [ref=e1149]: ★
+                  - generic [ref=e1150]:
+                    - text: ★
+                    - generic [ref=e1151]: ★
+                  - generic [ref=e1152]:
+                    - text: ★
+                    - generic [ref=e1153]: ★
+                  - generic [ref=e1154]:
+                    - text: ★
+                    - generic [ref=e1155]: ★
+                  - generic [ref=e1156]:
+                    - text: ★
+                    - generic [ref=e1157]: ★
+                - generic [ref=e1158]: "4.5"
+                - generic [ref=e1159]: (876)
+              - paragraph [ref=e1160]: By AromaZen
+              - paragraph [ref=e1161]: Ultrasonic cool-mist aromatherapy diffuser with 7-colour LED ambient light, 4 ti…
+              - generic [ref=e1162]:
+                - generic [ref=e1163]:
+                  - generic [ref=e1164]: $38.99
+                  - generic [ref=e1165]: In stock
+                - link "View Details" [ref=e1167] [cursor=pointer]:
+                  - /url: /products/38
+          - generic [ref=e1168]:
+            - link "🧘 🌿 Wellness" [ref=e1169] [cursor=pointer]:
+              - /url: /products/39
+              - generic [ref=e1170]:
+                - text: 🧘
+                - generic [ref=e1171]: 🌿 Wellness
+            - generic [ref=e1172]:
+              - link [ref=e1173] [cursor=pointer]:
+                - /url: /products/39
+                - heading "High-Density Foam Roller" [level=3] [ref=e1174]
+              - generic [ref=e1175]:
+                - generic [ref=e1176]:
+                  - generic [ref=e1177]:
+                    - text: ★
+                    - generic [ref=e1178]: ★
+                  - generic [ref=e1179]:
+                    - text: ★
+                    - generic [ref=e1180]: ★
+                  - generic [ref=e1181]:
+                    - text: ★
+                    - generic [ref=e1182]: ★
+                  - generic [ref=e1183]:
+                    - text: ★
+                    - generic [ref=e1184]: ★
+                  - generic [ref=e1185]:
+                    - text: ★
+                    - generic [ref=e1186]: ★
+                - generic [ref=e1187]: "4.6"
+                - generic [ref=e1188]: (1,543)
+              - paragraph [ref=e1189]: By RecoverPro
+              - paragraph [ref=e1190]: Professional-grade EPP high-density foam roller for myofascial release, post-wor…
+              - generic [ref=e1191]:
+                - generic [ref=e1192]:
+                  - generic [ref=e1193]: $29.99
+                  - generic [ref=e1194]: In stock
+                - link "View Details" [ref=e1196] [cursor=pointer]:
+                  - /url: /products/39
+          - generic [ref=e1197]:
+            - link "🖥️ ⚡ Electronics" [ref=e1198] [cursor=pointer]:
+              - /url: /products/40
+              - generic [ref=e1199]:
+                - text: 🖥️
+                - generic [ref=e1200]: ⚡ Electronics
+            - generic [ref=e1201]:
+              - link [ref=e1202] [cursor=pointer]:
+                - /url: /products/40
+                - heading "DDR4 RAM Kit" [level=3] [ref=e1203]
+              - generic [ref=e1204]:
+                - generic [ref=e1205]:
+                  - generic [ref=e1206]:
+                    - text: ★
+                    - generic [ref=e1207]: ★
+                  - generic [ref=e1208]:
+                    - text: ★
+                    - generic [ref=e1209]: ★
+                  - generic [ref=e1210]:
+                    - text: ★
+                    - generic [ref=e1211]: ★
+                  - generic [ref=e1212]:
+                    - text: ★
+                    - generic [ref=e1213]: ★
+                  - generic [ref=e1214]:
+                    - text: ★
+                    - generic [ref=e1215]: ★
+                - generic [ref=e1216]: "4.7"
+                - generic [ref=e1217]: (3,842)
+              - paragraph [ref=e1218]: By Corsair
+              - paragraph [ref=e1219]: High-performance DDR4 desktop memory kit with XMP 2.0 profile support for one-cl…
+              - generic [ref=e1220]:
+                - generic [ref=e1221]:
+                  - generic [ref=e1222]: $49.99
+                  - generic [ref=e1223]: In stock
+                - link "View Details" [ref=e1225] [cursor=pointer]:
+                  - /url: /products/40
+          - generic [ref=e1226]:
+            - link "🖥️ ⚡ Electronics" [ref=e1227] [cursor=pointer]:
+              - /url: /products/41
+              - generic [ref=e1228]:
+                - text: 🖥️
+                - generic [ref=e1229]: ⚡ Electronics
+            - generic [ref=e1230]:
+              - link [ref=e1231] [cursor=pointer]:
+                - /url: /products/41
+                - heading "DDR5 RAM Kit" [level=3] [ref=e1232]
+              - generic [ref=e1233]:
+                - generic [ref=e1234]:
+                  - generic [ref=e1235]:
+                    - text: ★
+                    - generic [ref=e1236]: ★
+                  - generic [ref=e1237]:
+                    - text: ★
+                    - generic [ref=e1238]: ★
+                  - generic [ref=e1239]:
+                    - text: ★
+                    - generic [ref=e1240]: ★
+                  - generic [ref=e1241]:
+                    - text: ★
+                    - generic [ref=e1242]: ★
+                  - generic [ref=e1243]:
+                    - text: ★
+                    - generic [ref=e1244]: ★
+                - generic [ref=e1245]: "4.6"
+                - generic [ref=e1246]: (1,987)
+              - paragraph [ref=e1247]: By Kingston Fury
+              - paragraph [ref=e1248]: Next-gen DDR5 desktop memory with on-die ECC for data integrity, XMP 3.0 and EXP…
+              - generic [ref=e1249]:
+                - generic [ref=e1250]:
+                  - generic [ref=e1251]: $89.99
+                  - generic [ref=e1252]: In stock
+                - link "View Details" [ref=e1254] [cursor=pointer]:
+                  - /url: /products/41
+          - generic [ref=e1255]:
+            - link "💾 ⚡ Electronics" [ref=e1256] [cursor=pointer]:
+              - /url: /products/42
+              - generic [ref=e1257]:
+                - text: 💾
+                - generic [ref=e1258]: ⚡ Electronics
+            - generic [ref=e1259]:
+              - link [ref=e1260] [cursor=pointer]:
+                - /url: /products/42
+                - heading "NVMe PCIe SSD" [level=3] [ref=e1261]
+              - generic [ref=e1262]:
+                - generic [ref=e1263]:
+                  - generic [ref=e1264]:
+                    - text: ★
+                    - generic [ref=e1265]: ★
+                  - generic [ref=e1266]:
+                    - text: ★
+                    - generic [ref=e1267]: ★
+                  - generic [ref=e1268]:
+                    - text: ★
+                    - generic [ref=e1269]: ★
+                  - generic [ref=e1270]:
+                    - text: ★
+                    - generic [ref=e1271]: ★
+                  - generic [ref=e1272]:
+                    - text: ★
+                    - generic [ref=e1273]: ★
+                - generic [ref=e1274]: "4.8"
+                - generic [ref=e1275]: (5,231)
+              - paragraph [ref=e1276]: By Samsung
+              - paragraph [ref=e1277]: High-speed PCIe 4.0 NVMe M.2 solid state drive delivering up to 7,450 MB/s seque…
+              - generic [ref=e1278]:
+                - generic [ref=e1279]:
+                  - generic [ref=e1280]: $89.99
+                  - generic [ref=e1281]: In stock
+                - link "View Details" [ref=e1283] [cursor=pointer]:
+                  - /url: /products/42
+          - generic [ref=e1284]:
+            - link "💾 ⚡ Electronics" [ref=e1285] [cursor=pointer]:
+              - /url: /products/43
+              - generic [ref=e1286]:
+                - text: 💾
+                - generic [ref=e1287]: ⚡ Electronics
+            - generic [ref=e1288]:
+              - link [ref=e1289] [cursor=pointer]:
+                - /url: /products/43
+                - heading "SATA SSD" [level=3] [ref=e1290]
+              - generic [ref=e1291]:
+                - generic [ref=e1292]:
+                  - generic [ref=e1293]:
+                    - text: ★
+                    - generic [ref=e1294]: ★
+                  - generic [ref=e1295]:
+                    - text: ★
+                    - generic [ref=e1296]: ★
+                  - generic [ref=e1297]:
+                    - text: ★
+                    - generic [ref=e1298]: ★
+                  - generic [ref=e1299]:
+                    - text: ★
+                    - generic [ref=e1300]: ★
+                  - generic [ref=e1301]:
+                    - text: ★
+                    - generic [ref=e1302]: ★
+                - generic [ref=e1303]: "4.7"
+                - generic [ref=e1304]: (8,432)
+              - paragraph [ref=e1305]: By Crucial
+              - paragraph [ref=e1306]: Reliable SATA III 6Gb/s solid state drive — the perfect upgrade from a spinning …
+              - generic [ref=e1307]:
+                - generic [ref=e1308]:
+                  - generic [ref=e1309]: $54.99
+                  - generic [ref=e1310]: In stock
+                - link "View Details" [ref=e1312] [cursor=pointer]:
+                  - /url: /products/43
+          - generic [ref=e1313]:
+            - link "🖴 ⚡ Electronics" [ref=e1314] [cursor=pointer]:
+              - /url: /products/44
+              - generic [ref=e1315]:
+                - text: 🖴
+                - generic [ref=e1316]: ⚡ Electronics
+            - generic [ref=e1317]:
+              - link [ref=e1318] [cursor=pointer]:
+                - /url: /products/44
+                - heading "Hard Disk Drive (HDD)" [level=3] [ref=e1319]
+              - generic [ref=e1320]:
+                - generic [ref=e1321]:
+                  - generic [ref=e1322]:
+                    - text: ★
+                    - generic [ref=e1323]: ★
+                  - generic [ref=e1324]:
+                    - text: ★
+                    - generic [ref=e1325]: ★
+                  - generic [ref=e1326]:
+                    - text: ★
+                    - generic [ref=e1327]: ★
+                  - generic [ref=e1328]:
+                    - text: ★
+                    - generic [ref=e1329]: ★
+                  - generic [ref=e1330]:
+                    - text: ★
+                    - generic [ref=e1331]: ★
+                - generic [ref=e1332]: "4.5"
+                - generic [ref=e1333]: (6,123)
+              - paragraph [ref=e1334]: By Seagate
+              - paragraph [ref=e1335]: High-capacity 3.5" desktop hard drive for bulk storage, NAS arrays, and surveill…
+              - generic [ref=e1336]:
+                - generic [ref=e1337]:
+                  - generic [ref=e1338]: $44.99
+                  - generic [ref=e1339]: In stock
+                - link "View Details" [ref=e1341] [cursor=pointer]:
+                  - /url: /products/44
+          - generic [ref=e1342]:
+            - link "⚡ ⚡ Electronics" [ref=e1343] [cursor=pointer]:
+              - /url: /products/45
+              - generic [ref=e1344]:
+                - text: ⚡
+                - generic [ref=e1345]: ⚡ Electronics
+            - generic [ref=e1346]:
+              - link [ref=e1347] [cursor=pointer]:
+                - /url: /products/45
+                - heading "80+ Gold Modular PSU" [level=3] [ref=e1348]
+              - generic [ref=e1349]:
+                - generic [ref=e1350]:
+                  - generic [ref=e1351]:
+                    - text: ★
+                    - generic [ref=e1352]: ★
+                  - generic [ref=e1353]:
+                    - text: ★
+                    - generic [ref=e1354]: ★
+                  - generic [ref=e1355]:
+                    - text: ★
+                    - generic [ref=e1356]: ★
+                  - generic [ref=e1357]:
+                    - text: ★
+                    - generic [ref=e1358]: ★
+                  - generic [ref=e1359]:
+                    - text: ★
+                    - generic [ref=e1360]: ★
+                - generic [ref=e1361]: "4.8"
+                - generic [ref=e1362]: (4,231)
+              - paragraph [ref=e1363]: By Corsair
+              - paragraph [ref=e1364]: Fully modular ATX power supply with 80 Plus Gold efficiency (90% at 50% load). A…
+              - generic [ref=e1365]:
+                - generic [ref=e1366]:
+                  - generic [ref=e1367]: $89.99
+                  - generic [ref=e1368]: In stock
+                - link "View Details" [ref=e1370] [cursor=pointer]:
+                  - /url: /products/45
+          - generic [ref=e1371]:
+            - link "🔋 ⚡ Electronics" [ref=e1372] [cursor=pointer]:
+              - /url: /products/46
+              - generic [ref=e1373]:
+                - text: 🔋
+                - generic [ref=e1374]: ⚡ Electronics
+            - generic [ref=e1375]:
+              - link [ref=e1376] [cursor=pointer]:
+                - /url: /products/46
+                - heading "High-Capacity Power Bank" [level=3] [ref=e1377]
+              - generic [ref=e1378]:
+                - generic [ref=e1379]:
+                  - generic [ref=e1380]:
+                    - text: ★
+                    - generic [ref=e1381]: ★
+                  - generic [ref=e1382]:
+                    - text: ★
+                    - generic [ref=e1383]: ★
+                  - generic [ref=e1384]:
+                    - text: ★
+                    - generic [ref=e1385]: ★
+                  - generic [ref=e1386]:
+                    - text: ★
+                    - generic [ref=e1387]: ★
+                  - generic [ref=e1388]:
+                    - text: ★
+                    - generic [ref=e1389]: ★
+                - generic [ref=e1390]: "4.7"
+                - generic [ref=e1391]: (3,109)
+              - paragraph [ref=e1392]: By Anker
+              - paragraph [ref=e1393]: Laptop-grade power bank with 140W USB-C bidirectional charging — fast enough to …
+              - generic [ref=e1394]:
+                - generic [ref=e1395]:
+                  - generic [ref=e1396]: $79.99
+                  - generic [ref=e1397]: In stock
+                - link "View Details" [ref=e1399] [cursor=pointer]:
+                  - /url: /products/46
+          - generic [ref=e1400]:
+            - link "🖥️ ⚡ Electronics" [ref=e1401] [cursor=pointer]:
+              - /url: /products/47
+              - generic [ref=e1402]:
+                - text: 🖥️
+                - generic [ref=e1403]: ⚡ Electronics
+            - generic [ref=e1404]:
+              - link [ref=e1405] [cursor=pointer]:
+                - /url: /products/47
+                - heading "Intel ATX Motherboard" [level=3] [ref=e1406]
+              - generic [ref=e1407]:
+                - generic [ref=e1408]:
+                  - generic [ref=e1409]:
+                    - text: ★
+                    - generic [ref=e1410]: ★
+                  - generic [ref=e1411]:
+                    - text: ★
+                    - generic [ref=e1412]: ★
+                  - generic [ref=e1413]:
+                    - text: ★
+                    - generic [ref=e1414]: ★
+                  - generic [ref=e1415]:
+                    - text: ★
+                    - generic [ref=e1416]: ★
+                  - generic [ref=e1417]:
+                    - text: ★
+                    - generic [ref=e1418]: ★
+                - generic [ref=e1419]: "4.7"
+                - generic [ref=e1420]: (1,892)
+              - paragraph [ref=e1421]: By ASUS
+              - paragraph [ref=e1422]: ATX form-factor motherboard for Intel 12th/13th/14th Gen processors (LGA1700 soc…
+              - generic [ref=e1423]:
+                - generic [ref=e1424]:
+                  - generic [ref=e1425]: $189.99
+                  - generic [ref=e1426]: In stock
+                - link "View Details" [ref=e1428] [cursor=pointer]:
+                  - /url: /products/47
+          - generic [ref=e1429]:
+            - link "🖥️ ⚡ Electronics" [ref=e1430] [cursor=pointer]:
+              - /url: /products/48
+              - generic [ref=e1431]:
+                - text: 🖥️
+                - generic [ref=e1432]: ⚡ Electronics
+            - generic [ref=e1433]:
+              - link [ref=e1434] [cursor=pointer]:
+                - /url: /products/48
+                - heading "AMD ATX Motherboard" [level=3] [ref=e1435]
+              - generic [ref=e1436]:
+                - generic [ref=e1437]:
+                  - generic [ref=e1438]:
+                    - text: ★
+                    - generic [ref=e1439]: ★
+                  - generic [ref=e1440]:
+                    - text: ★
+                    - generic [ref=e1441]: ★
+                  - generic [ref=e1442]:
+                    - text: ★
+                    - generic [ref=e1443]: ★
+                  - generic [ref=e1444]:
+                    - text: ★
+                    - generic [ref=e1445]: ★
+                  - generic [ref=e1446]:
+                    - text: ★
+                    - generic [ref=e1447]: ★
+                - generic [ref=e1448]: "4.6"
+                - generic [ref=e1449]: (1,432)
+              - paragraph [ref=e1450]: By MSI
+              - paragraph [ref=e1451]: ATX form-factor motherboard for AMD Ryzen 7000 series processors (AM5 socket). S…
+              - generic [ref=e1452]:
+                - generic [ref=e1453]:
+                  - generic [ref=e1454]: $219.99
+                  - generic [ref=e1455]: In stock
+                - link "View Details" [ref=e1457] [cursor=pointer]:
+                  - /url: /products/48
+  - button "Open Next.js Dev Tools" [ref=e36] [cursor=pointer]
+  - alert [ref=e1458]
+  - generic [ref=e1459]:
+    - generic "Drag to resize" [ref=e1460]
+    - generic [ref=e1466]:
+      - generic [ref=e1467]:
+        - generic [ref=e1468]: 🤖
+        - generic [ref=e1469]:
+          - generic [ref=e1470]: SmartKart Assistant
+          - generic [ref=e1471]: Online · Powered by AI
+      - generic [ref=e1473]:
+        - button "🗑️" [ref=e1474] [cursor=pointer]
+        - button "✕" [ref=e1475] [cursor=pointer]
+    - generic [ref=e1478]:
+      - generic [ref=e1479]: 🤖
+      - generic [ref=e1480]: Hi! I'm your EA SmartKart assistant. Ask me about products, compare items, or say "build me a gaming PC" to get an interactive bundle! 🛍️
+    - generic [ref=e1482]:
+      - textbox "Ask about products, build a bundle…" [ref=e1483]
+      - button "➤" [ref=e1484] [cursor=pointer]

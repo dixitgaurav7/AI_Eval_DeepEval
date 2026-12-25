@@ -1,0 +1,8 @@
+2026-11-13 16:02:14,260 - main - INFO - Starting up e-commerce API...
+2026-11-13 16:02:14,290 - database - INFO - Database initialized successfully
+2026-11-13 16:03:36,518 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-13 16:03:37,346 - rag - INFO - Built vector store with 48 products
+2026-11-13 16:03:37,378 - main - INFO - Vector store built successfully
+2026-11-13 16:03:54,495 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-13 16:03:59,240 - main - INFO - LLM warmed up successfully
+INFO:     127.0.0.1:49209 - "GET /api/health HTTP/1.1" 200 OK

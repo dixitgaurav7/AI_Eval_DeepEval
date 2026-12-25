@@ -1,0 +1,22 @@
+2026-11-13T10:36:24.103Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:36:24.743Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:36:31.910Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:46:20.094Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T10:46:20.349Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T12:24:19.486Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T12:24:19.791Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T12:24:21.066Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T14:27:13.336Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T14:27:17.544Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+2026-11-13T14:27:19.062Z [ERROR]: Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31

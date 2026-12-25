@@ -1,0 +1,34 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "🛍️ EA SmartKart" [ref=e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e4]: 🛍️
+      - text: EA SmartKart
+    - generic [ref=e5]:
+      - link "Products" [ref=e6] [cursor=pointer]:
+        - /url: /
+      - link "Orders" [ref=e7] [cursor=pointer]:
+        - /url: /orders
+    - link "🛒 Cart" [ref=e8] [cursor=pointer]:
+      - /url: /cart
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - complementary [ref=e11]:
+        - paragraph [ref=e13]: Browse by Category
+        - button "🏪 All Products 0" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: 🏪
+          - generic [ref=e16]: All Products
+          - generic [ref=e17]: "0"
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - heading "🏪 Shop Everything" [level=1] [ref=e21]
+          - paragraph [ref=e22]: 0 products across 0 categories
+        - generic [ref=e23]:
+          - textbox "Search all products…" [ref=e24]
+          - button "Search" [ref=e25] [cursor=pointer]
+        - generic [ref=e26]:
+          - generic [ref=e27]: 🔍
+          - paragraph [ref=e28]: No products found
+          - paragraph [ref=e29]: Try adjusting your search or selecting a different category
+  - button "🤖" [ref=e30] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=e36] [cursor=pointer]

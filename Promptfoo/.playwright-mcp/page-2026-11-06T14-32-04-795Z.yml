@@ -1,0 +1,34 @@
+- generic [active] [ref=f2e1]:
+  - navigation [ref=f2e2]:
+    - link "🛍️ EA SmartKart" [ref=f2e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f2e4]: 🛍️
+      - text: EA SmartKart
+    - generic [ref=f2e5]:
+      - link "Products" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+      - link "Orders" [ref=f2e7] [cursor=pointer]:
+        - /url: /orders
+    - link "🛒 Cart" [ref=f2e8] [cursor=pointer]:
+      - /url: /cart
+  - main [ref=f2e9]:
+    - generic [ref=f2e10]:
+      - complementary [ref=f2e11]:
+        - paragraph [ref=f2e13]: Browse by Category
+        - button "🏪 All Products 0" [ref=f2e14] [cursor=pointer]:
+          - generic [ref=f2e15]: 🏪
+          - generic [ref=f2e16]: All Products
+          - generic [ref=f2e17]: "0"
+      - generic [ref=f2e19]:
+        - generic [ref=f2e20]:
+          - heading "🏪 Shop Everything" [level=1] [ref=f2e21]
+          - paragraph [ref=f2e22]: 0 products across 0 categories
+        - generic [ref=f2e23]:
+          - textbox "Search all products…" [ref=f2e24]
+          - button "Search" [ref=f2e25] [cursor=pointer]
+        - generic [ref=f2e26]:
+          - generic [ref=f2e27]: 🔍
+          - paragraph [ref=f2e28]: No products found
+          - paragraph [ref=f2e29]: Try adjusting your search or selecting a different category
+  - button "🤖" [ref=f2e30] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f2e36] [cursor=pointer]

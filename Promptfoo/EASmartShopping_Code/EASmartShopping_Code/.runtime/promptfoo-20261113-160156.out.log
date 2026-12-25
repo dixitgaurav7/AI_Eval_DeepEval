@@ -1,0 +1,23 @@
+Server running at http://localhost:15500 and monitoring for new evals.
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
+Error setting vars: prompt,sessionId for eval eval-JnO-2026-11-12T14:22:31: Error: Failed query: update "evals" set "vars" = ? where "evals"."id" = ?
+params: ["prompt","sessionId"],eval-JnO-2026-11-12T14:22:31
